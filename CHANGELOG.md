@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.14.0](https://github.com/Misoto22/ci/compare/v0.13.0...v0.14.0) (2026-12-22)
+
+
+### Features
+
+* **ghcr-retag:** accept a runs-on input ([#45](https://github.com/Misoto22/ci/issues/45)) ([bfc2516](https://github.com/Misoto22/ci/commit/bfc2516a243ba46642b8deb3b2f916330e0b888a))
+
 ## [0.13.0](https://github.com/Misoto22/ci/compare/v0.12.1...v0.13.0) (2026-11-27)
 
 

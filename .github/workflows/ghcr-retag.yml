@@ -33,10 +33,17 @@ on:
             1.2
         required: true
         type: string
+      runs-on:
+        description: >-
+          JSON array of runner labels, consumed with fromJSON. A reusable
+          workflow cannot take a list input, hence the JSON string.
+        required: false
+        type: string
+        default: '["ubuntu-latest"]'
 
 jobs:
   ghcr-retag:
-    runs-on: ubuntu-latest
+    runs-on: ${{ fromJSON(inputs.runs-on) }}
     permissions:
       contents: read
       packages: write

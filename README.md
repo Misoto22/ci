@@ -436,6 +436,7 @@ jobs:
 Copies an existing manifest onto new tags with `docker buildx imagetools create`
 — no rebuild, same digest, same attestation, multi-arch preserved. The point is
 that a rollback can point `KIOKU_IMAGE_TAG` at `v1.2.3` instead of a commit hash.
+`runs-on` takes the same JSON string as `node-ci` (default `'["ubuntu-latest"]'`).
 
 ### `docker-publish.yml`
 
